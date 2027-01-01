@@ -14,6 +14,6 @@ Portfolio et CV : https://ermilsonn-derys1.github.io
 | [lol-partie-jouee](https://github.com/ermilsonn-derys1/lol-partie-jouee) | À quelle minute une partie de League of Legends est-elle jouée ? | Python, scikit-learn |
 | [delinquance-departements](https://github.com/ermilsonn-derys1/delinquance-departements) | Dix ans de faits enregistrés, département par département | Python, pandas |
 | [accidents-new-york](https://github.com/ermilsonn-derys1/accidents-new-york) | Les accidents ont-ils vraiment chuté de 60 % à New York ? | Python, Power BI |
-| [velos-washington](https://github.com/ermilsonn-derys1/velos-washington) | Abonnés et occasionnels : deux publics, deux semaines | SAS, Python, statsmodels |
+| [velos-washington](https://github.com/ermilsonn-derys1/velos-washington) | Abonnés et occasionnels : deux publics, deux semaines | R, SAS, Python, statsmodels |
 
 Contact : ermilsonnderys@gmail.com
